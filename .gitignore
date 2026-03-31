@@ -1,0 +1,31 @@
+# Build output
+*.exe
+*.o
+*.a
+obj/
+bin/
+
+# Zip archives
+*.zip
+
+# CodeBlocks project metadata
+*.depend
+*.layout
+
+# Doxygen generated output
+html/
+
+# Word docs
+*.doc
+*.docx
+
+# Junk
+__MACOSX/
+*.DS_Store
+gmon.out
+
+# Other assignments/reference folders (not our work)
+ICT283(Joel)/
+ICT283(mav)/
+Assignment1-everything/
+ICT283_send_es/

@@ -1,0 +1,18 @@
+Malware declaration: This submission has been checked and does not contain malware.
+
+What works:
+- Loading all CSV files listed in data/data_source.txt into map<int, Vector<WeatherRec>> and BST<int>
+- Option 1: Average wind speed and sample stdev for a specific month and year
+- Option 2: Average ambient air temperature and stdev for each month of a given year
+- Option 3: sPCC (S_T, S_R, T_R) for a user-specified month across all loaded years
+- Option 4: Avg wind speed (stdev, mad), avg temperature (stdev, mad), total solar radiation per month written to WindTempSolar.csv
+- BST.Search used in options 1, 2, 4 to verify year exists before querying map
+- BST.InOrder with function pointer callback (YearCollector::Add) used in option 3 to collect sorted years
+- Consecutive duplicate date-time records within a file are skipped during loading
+- No Data reported correctly for months/years with no records
+
+What does not work:
+- Non-integer input during menu choices (cin does not recover from non-numeric input)
+- Cross-file duplicate detection: only consecutive within-file duplicates are skipped;
+  duplicate records across different files are not detected (not expected given the
+  non-overlapping time periods of the provided source files)

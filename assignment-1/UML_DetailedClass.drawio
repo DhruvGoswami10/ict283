@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.5.6">
+  <diagram id="vm8e8TJaCwYP_ueB3O9n" name="Page-1">
+    <mxGraphModel dx="3021" dy="663" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="ICT283 Assignment 1 - Detailed Class Diagram (Low-Level UML)" vertex="1">
+          <mxGeometry height="30" width="850" x="400" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="date_title" parent="1" style="swimlane;startSize=26;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="Date" vertex="1">
+          <mxGeometry height="220" width="220" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="date_attrs" parent="date_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="- day : int&#xa;- month : int&#xa;- year : int" vertex="1">
+          <mxGeometry height="60" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="date_div1" parent="date_title" style="line;strokeColor=#6c8ebf;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="220" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="date_ops" parent="date_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ Date()&#xa;+ Date(d:int, m:int, y:int)&#xa;+ GetDay() : int&#xa;+ GetMonth() : int&#xa;+ GetYear() : int&#xa;+ SetDay(d:int) : void&#xa;+ SetMonth(m:int) : void&#xa;+ SetYear(y:int) : void" vertex="1">
+          <mxGeometry height="126" width="220" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="time_title" parent="1" style="swimlane;startSize=26;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="Time" vertex="1">
+          <mxGeometry height="190" width="220" x="300" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="time_attrs" parent="time_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="- hours : int&#xa;- minutes : int" vertex="1">
+          <mxGeometry height="44" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="time_div1" parent="time_title" style="line;strokeColor=#6c8ebf;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="time_ops" parent="time_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ Time()&#xa;+ Time(h:int, m:int)&#xa;+ GetHours() : int&#xa;+ GetMinutes() : int&#xa;+ SetHours(h:int) : void&#xa;+ SetMinutes(m:int) : void" vertex="1">
+          <mxGeometry height="112" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="wr_title" parent="1" style="swimlane;startSize=44;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;" value="&lt;&lt;CppStruct&gt;&gt;&#xa;WeatherRec" vertex="1">
+          <mxGeometry height="160" width="230" x="560" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wr_fields" parent="wr_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ date : Date&#xa;+ time : Time&#xa;+ speed : float&#xa;+ temperature : float&#xa;+ solarRadiation : float" vertex="1">
+          <mxGeometry height="80" width="230" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="wr_div" parent="wr_title" style="line;strokeColor=#9673a6;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="wr_ops" parent="wr_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;fontStyle=2;" value="(no methods)" vertex="1">
+          <mxGeometry height="26" width="230" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vec_tparam" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;dashed=1;" value="T : class" vertex="1">
+          <mxGeometry height="26" width="90" x="1090" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vec_title" parent="1" style="swimlane;startSize=26;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Vector&lt;T&gt;" vertex="1">
+          <mxGeometry height="270" width="240" x="860" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vec_attrs" parent="vec_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="- data : T*&#xa;- size : int&#xa;- capacity : int" vertex="1">
+          <mxGeometry height="58" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vec_div1" parent="vec_title" style="line;strokeColor=#d6b656;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="vec_ops" parent="vec_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ Vector()&#xa;+ Vector(const Vector&amp;amp;)&#xa;+ ~Vector()&#xa;+ operator=(const Vector&amp;amp;) : Vector&amp;amp;&#xa;+ Append(item:T) : void&#xa;+ operator[](i:int) : T&amp;amp;&#xa;+ operator[](i:int) const : const T&amp;amp;&#xa;+ GetSize() : int&#xa;+ GetCapacity() : int&#xa;- Resize() : void" vertex="1">
+          <mxGeometry height="178" width="240" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_title" parent="1" style="swimlane;startSize=44;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" value="&lt;&lt;module&gt;&gt;&#xa;Statistics" vertex="1">
+          <mxGeometry height="110" width="240" x="1030" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_div" parent="stat_title" style="line;strokeColor=#82b366;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_ops" parent="stat_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ mean(v : Vector&lt;float&gt;) : float&#xa;+ stdev(v : Vector&lt;float&gt;) : float&#xa;+ sum(v : Vector&lt;float&gt;) : float" vertex="1">
+          <mxGeometry height="58" width="240" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="dl_title" parent="1" style="swimlane;startSize=44;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" value="&lt;&lt;module&gt;&gt;&#xa;DataLoader" vertex="1">
+          <mxGeometry height="80" width="280" x="30" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="dl_div" parent="dl_title" style="line;strokeColor=#82b366;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="dl_ops" parent="dl_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ loadData(filename:string, data:Vector&lt;WeatherRec&gt;&amp;amp;) : bool" vertex="1">
+          <mxGeometry height="28" width="280" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_title" parent="1" style="swimlane;startSize=44;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" value="&lt;&lt;module&gt;&gt;&#xa;Menu" vertex="1">
+          <mxGeometry height="140" width="280" x="360" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_div" parent="menu_title" style="line;strokeColor=#82b366;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_ops" parent="menu_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ displayMenu() : void&#xa;+ option1(data:Vector&lt;WeatherRec&gt;) : void&#xa;+ option2(data:Vector&lt;WeatherRec&gt;) : void&#xa;+ option3(data:Vector&lt;WeatherRec&gt;) : void&#xa;+ option4(data:Vector&lt;WeatherRec&gt;) : void" vertex="1">
+          <mxGeometry height="88" width="280" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="main_title" parent="1" style="swimlane;startSize=44;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="&lt;&lt;entry point&gt;&gt;&#xa;main" vertex="1">
+          <mxGeometry height="80" width="180" x="590" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="main_div" parent="main_title" style="line;strokeColor=#6c8ebf;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="180" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="main_ops" parent="main_title" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;html=1;" value="+ main() : int" vertex="1">
+          <mxGeometry height="26" width="180" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="wr_title" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=diamondThin;startFill=1;fontSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="date_title" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="160" />
+              <mxPoint x="545" y="190" />
+              <mxPoint x="275" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="wr_title" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=diamondThin;startFill=1;fontSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="time_title" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="160" />
+              <mxPoint x="545" y="175" />
+              <mxPoint x="535" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_tparam" edge="1" parent="1" source="vec_tparam" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=none;fontSize=10;" target="vec_title" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="dl_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="vec_title" value="&lt;&lt;populates&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="600" />
+              <mxPoint x="180" y="650" />
+              <mxPoint x="820" y="650" />
+              <mxPoint x="820" y="210" />
+              <mxPoint x="860" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="menu_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="vec_title" value="&lt;&lt;reads&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="710" />
+              <mxPoint x="840" y="710" />
+              <mxPoint x="840" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="menu_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="stat_title" value="&lt;&lt;uses&gt;&gt;">
+          <mxGeometry relative="1" x="0.613" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="730" y="550" />
+              <mxPoint x="730" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="main_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="dl_title" value="&lt;&lt;uses&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="main_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="menu_title" value="&lt;&lt;uses&gt;&gt;">
+          <mxGeometry relative="1" x="0.5973" y="90" as="geometry">
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="stat_title" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;fontSize=10;" target="vec_title" value="&lt;&lt;operates on&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="wr_title" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;fontSize=10;" target="vec_title" value="element type">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="160" />
+              <mxPoint x="860" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=10;fillColor=#ffffc0;strokeColor=#b8860b;" value="Rule of 3:&#xa;- Copy constructor (deep copy)&#xa;- Assignment operator (+ self-check)&#xa;- Destructor (delete[] data)" vertex="1">
+          <mxGeometry height="80" width="190" x="1140" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="note1e" edge="1" parent="1" source="note1" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;" target="vec_title" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=10;fillColor=#ffffc0;strokeColor=#b8860b;" value="No range validation on&#xa;setters (known limitation)" vertex="1">
+          <mxGeometry height="60" width="190" x="-60" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="note2e" edge="1" parent="1" source="note2" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;" target="date_title" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

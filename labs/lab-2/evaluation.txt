@@ -1,0 +1,10 @@
+What works
+- Reads coins.txt, accumulates totals per customer and currency, and reports invalid amount line numbers.
+- Menu search by name prints change with greedy coin selection and omits zero counts.
+- Writes change.csv in the required sentence/CSV format on exit.
+
+What does not work
+- No defects observed in the executed tests; untested areas include >100 unique customers and malformed lines that do not match the expected pattern.
+
+Malware scan declaration
+- Malware scan NOT YET PERFORMED. Replace this line with: tool name, version, date, and result (e.g., "Windows Defender 4.xx, 26 Jan 2026, no threats found"). 

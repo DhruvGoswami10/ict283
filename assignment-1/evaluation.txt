@@ -1,0 +1,97 @@
+ICT283 Assignment 1 - Evaluation
+Dhruv Goswami | 35373785
+
+WHAT WORKS
+
+- Program builds and runs without errors.
+
+- Data loading: reads the CSV filename from data/data_source.txt and
+  loads all records correctly. Column positions are detected dynamically
+  from the CSV header row (WAST, S, T, SR), so the program is not
+  fragile to changes in column order. Rows with missing or N/A values
+  are handled gracefully by defaulting to 0.
+
+- Option 1 (wind speed): correctly filters records by month and year,
+  converts m/s to km/h, computes mean and sample stdev, and prints
+  the result. Outputs "No Data" if no records match.
+
+- Option 2 (temperature): iterates over all 12 months for the given
+  year, computes mean and sample stdev for each, and prints "No Data"
+  for months with no records.
+
+- Option 3 (solar radiation): correctly applies the >= 100 W/m2
+  threshold filter, converts 10-minute W/m2 readings to kWh/m2 using
+  the formula SUM / 6 / 1000, and prints "No Data" for months with no
+  qualifying readings.
+
+- Option 4 (CSV output): creates WindTempSolar.csv with the year on the
+  first line, followed by rows in the format Month,mean(stdev),mean(stdev),
+  kWh/m2. Months with no data are skipped. If the year has no data at all,
+  "No Data" is written to the file.
+
+- Vector class: implements the Rule of 3 (copy constructor, assignment
+  operator, destructor). Automatic resizing (doubling capacity) works
+  correctly. Verified with unit tests T01-T06.
+
+- Statistics functions (mean, stdev, sum): all three are correctly
+  implemented as free functions operating on Vector<float>, completely
+  decoupled from the weather data types. Verified with unit tests T07-T12.
+
+- Menu: invalid choices are handled, and choice 5 exits cleanly.
+
+--------------------------------------------------
+WHAT DOES NOT WORK / LIMITATIONS
+
+- Only one data file can be loaded per run. The program reads a single
+  filename from data_source.txt. To analyse a different year (e.g. 2014),
+  the user must manually update data_source.txt and restart the program.
+  A future improvement would be to support loading multiple CSV files.
+
+- No input validation on the month value entered by the user for
+  Option 1. If the user enters a value outside 1-12, the program
+  simply returns "No Data" rather than prompting again.
+
+- The Date and Time classes do not enforce range validation on setter
+  methods. For example, SetMonth(-5) would be accepted. The interface
+  is designed to allow validation to be added later without breaking
+  callers (OCP), but it has not been implemented in this version.
+
+----------------------------------------------------------------------
+ISSUES ENCOUNTERED AND HOW THEY WERE RESOLVED
+
+- During development, the CSV column detection initially used hardcoded
+  column indices which failed when column order changed between test
+  files. This was resolved by implementing FIND-COLUMN to dynamically
+  detect column positions from the header row.
+
+- The original design had all functions in main.cpp. After reviewing
+  the SOLID principles and the feedback notes on SRP, the code was
+  refactored: data loading was moved to DataLoader.h/cpp and menu
+  handling to Menu.h/cpp, giving each module a single responsibility.
+
+- Trimming of trailing whitespace from the filename read from
+  data_source.txt was necessary because Windows line endings (\r\n)
+  caused the filename to include a carriage return, which prevented
+  the file from being opened. This was resolved by stripping trailing
+  \r, \n, and space characters from the filename string.
+
+--------------------------------------------------------
+REFLECTION ON DESIGN
+
+- The decision to use a struct for WeatherRec and a class for Date/Time
+  was justified by the presence or absence of invariants. With hindsight
+  this separation is clean and easy to reason about.
+
+- The statistics functions being free functions decoupled from the
+  weather types was the most important design decision. It made it
+  straightforward to reuse them for any Vector<float> regardless of
+  what the floats represent (speed, temperature, or solar radiation).
+
+- The Vector template class implementing the Rule of 3 required careful
+  thought about deep vs shallow copy semantics. The self-assignment
+  check in the assignment operator was an important correctness detail.
+
+- If the design were to be extended, a map or table structure keyed by
+  year and month would improve the performance of options 1-4 from
+  O(n) per month to O(1) lookup. However, for the data sizes involved
+  in this assignment, the linear scan is acceptable.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_workspace_file>
+	<Workspace title="lab9">
+		<Project filename="intTree.cbp" />
+		<Project filename="dateTreeCSV.cbp" />
+		<Project filename="dateTreeTxt.cbp" />
+	</Workspace>
+</CodeBlocks_workspace_file>

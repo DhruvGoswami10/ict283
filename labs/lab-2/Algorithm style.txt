@@ -1,0 +1,64 @@
+Pseudocode convention: the algorithm writing style used in the ICT283 reference book Introduction to Algorithms by Cormen, Leiserson, Rivest and Stein. 
+
+You must follow pseudocode conventions from this book (see page 20 of the ebook found at my unit readings for ict283 https://murdoch.rl.talis.com/index.html).
+
+Example for writing "for" and "while" loop is found on page 18. Loops have loop invariants, and you should be careful that invariant holds for the loops you write.
+
+When writing subroutines(methods/functions/procedures), the input and output of the subroutines are specified as shown on page 16. This is the input and output of the algorithm on page 18.
+
+Note that this notation is non-verbose and shows only the essence of the algorithm. The notation also aims at programming language independence.
+
+For other notations not shown in the ebook, you must use the following pseudocode notation (mandatory):
+
+Use short meaningful names. Meaningful names should be meaningful to humans.
+
+Comment line starts with
+	//
+
+Logical operations
+
+	and, or, not, xor
+	
+Logical comparisons
+
+	==, <, <=, >, >=, !=
+
+To read two numbers from the keyboard
+
+	read kb, num1, num2
+	
+To write two numbers to console (i.e. screen)
+
+	write con, num1, num2
+	
+To open a file a file called data_source.txt for reading where logical file name is infile. Give meaningful names to logical file names. 
+
+	open read infile = "data_source.txt"
+	
+To open a file called out.txt for writing where logical file name is outfile.
+
+	open write outfile = "out.txt"
+
+To read 2 numbers from infile
+
+	read infile, num1, num2 
+	
+To write 2 numbers to outfile
+
+	write outfile, num1, num2
+
+To check if a logical file is available for use to read or write.
+
+	if (infile)       // or outfile
+		// do something
+		
+	if not(infile)    // or outfile      
+		error "infile error" // let programmer decide implementation
+	
+To assert a pre or postcondition or invariant
+
+eg. to guarantee num1 > 0. if check fails, program terminates with error message "num1 not > 0"
+
+	assert(num1>0, "num1 not > 0")
+	
+Pointers which are common in C or C++ are not shown in the pseudocode algorithms. A Java programmer might not know of this concept. Follow the advice in the ebook Introduction to Algorithms.

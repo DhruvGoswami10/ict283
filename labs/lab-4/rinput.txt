@@ -1,0 +1,16 @@
+35373785 2 5
+ICT283
+Data Structures and Abstractions
+3 90 30 6 2025
+ICT289
+Computer Graphics
+3 97 15 12 2025
+ICT159
+Foundations of Programming
+4 72 1 1 2024
+MAS183
+Statistical Data Analysis
+3 65 28 2 2024
+ICT170
+Computer Systems Architecture
+3 88 5 11 2024
